@@ -1,5 +1,8 @@
 # Barbearia do Pinguim
 
+[![PHP - sintaxe](https://github.com/domgaga79/barbearia-do-pinguim/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/barbearia-do-pinguim/actions/workflows/php-lint.yml)
+
+
 Sistema web de gestão de agendamentos, clientes e serviços de barbearia.
 
 **Endereço cadastrado:** https://barbeariadopinguim.bacuridigital.com
@@ -23,3 +26,7 @@ Utilize um ambiente PHP e MySQL de desenvolvimento, configure o banco local e re
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
+## Validação automatizada
+
+O [workflow PHP lint](.github/workflows/php-lint.yml) verifica apenas a sintaxe PHP dos arquivos versionados com PHP 8.4. Não executa a aplicação, não acessa banco e não realiza deploy. Não comprova compatibilidade de runtime, instalação completa ou funcionamento das integrações.
