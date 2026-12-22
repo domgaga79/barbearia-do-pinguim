@@ -5,7 +5,7 @@
 
 Sistema web de gestão de agendamentos, clientes e serviços de barbearia.
 
-**Endereço cadastrado:** https://barbeariadopinguim.bacuridigital.com
+[Consultar serviços e agendar um horário](https://barbeariadopinguim.bacuridigital.com/)
 
 ## Funcionalidades documentadas
 
